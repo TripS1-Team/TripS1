@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement or new capability for TripS1.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case / problem
+      description: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the interface, behavior, or change you would like.
